@@ -1,0 +1,42 @@
+/* -----genral sidebar css----- */
+
+.sidebar-background{
+    position: fixed;
+    /* display: none; */
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.sidebar-background > div{
+    /* display: none; */
+    margin-left: auto;
+    width: 420px;
+    background-color: white;
+}
+
+/* ---pincode sidebar--- */
+
+.pincode-sidebar h1{
+    font-size: 26px;
+    margin: 20px 0;
+}
+
+.pincode-sidebar form{
+    display: flex;
+    border-radius: 7px;
+    overflow: hidden;
+    box-sizing: border-box;
+    border: 1px var(--main-color) solid;
+}
+
+.pincode-sidebar form input{
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+}
+
+.pincode-sidebar form input
